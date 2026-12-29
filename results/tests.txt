@@ -1,0 +1,30 @@
+test_balance (tests.test_all.Emergence.test_balance) ... ok
+test_emergence_is_permanent (tests.test_all.Emergence.test_emergence_is_permanent) ... ok
+test_generator_criterion (tests.test_all.Emergence.test_generator_criterion) ... ok
+test_bound_attained (tests.test_all.Endings.test_bound_attained) ... ok
+test_one_memory_value_per_redeemed_scene (tests.test_all.Endings.test_one_memory_value_per_redeemed_scene) ... ok
+test_reprise (tests.test_all.Endings.test_reprise) ... ok
+test_erosion (tests.test_all.Identity.test_erosion) ... ok
+test_persistent_composes (tests.test_all.Identity.test_persistent_composes) ... ok
+test_tight_needs_memory (tests.test_all.Individual.test_tight_needs_memory) ... ok
+test_against_integer_program (tests.test_all.Loops.test_against_integer_program) ... ok
+test_small (tests.test_all.Loops.test_small) ... ok
+test_aspects (tests.test_all.Tables.test_aspects) ... ok
+test_core (tests.test_all.Tables.test_core) ... ok
+test_meanings_multiply (tests.test_all.Tables.test_meanings_multiply) ... ok
+test_memory_bounds (tests.test_all.Tables.test_memory_bounds) ... ok
+test_rectangle_criterion (tests.test_all.Tables.test_rectangle_criterion) ... ok
+test_congruence_against_brute_force (tests.test_all.Words.test_congruence_against_brute_force) ... ok
+test_conservative_keeps_distinctions (tests.test_all.Words.test_conservative_keeps_distinctions) ... ok
+test_defects (tests.test_development.DevelopmentChecks.test_defects) ... ok
+test_erosion_exhaustive (tests.test_development.DevelopmentChecks.test_erosion_exhaustive) ... ok
+test_founding (tests.test_development.DevelopmentChecks.test_founding) ... ok
+test_generators (tests.test_development.DevelopmentChecks.test_generators) ... ok
+test_same_self_table (tests.test_development.DevelopmentChecks.test_same_self_table) ... ok
+test_tight (tests.test_development.DevelopmentChecks.test_tight) ... ok
+test_warrior (tests.test_development.DevelopmentChecks.test_warrior) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 10.060s
+
+OK
