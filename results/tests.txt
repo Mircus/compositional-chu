@@ -23,8 +23,11 @@ test_generators (tests.test_development.DevelopmentChecks.test_generators) ... o
 test_same_self_table (tests.test_development.DevelopmentChecks.test_same_self_table) ... ok
 test_tight (tests.test_development.DevelopmentChecks.test_tight) ... ok
 test_warrior (tests.test_development.DevelopmentChecks.test_warrior) ... ok
+test_both (tests.test_weekend.Weekend.test_both) ... ok
+test_renewal (tests.test_weekend.Weekend.test_renewal) ... ok
+test_walk (tests.test_weekend.Weekend.test_walk) ... ok
 
 ----------------------------------------------------------------------
-Ran 25 tests in 10.060s
+Ran 28 tests in 11.690s
 
 OK
