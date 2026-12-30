@@ -17,6 +17,12 @@ test_memory_bounds (tests.test_all.Tables.test_memory_bounds) ... ok
 test_rectangle_criterion (tests.test_all.Tables.test_rectangle_criterion) ... ok
 test_congruence_against_brute_force (tests.test_all.Words.test_congruence_against_brute_force) ... ok
 test_conservative_keeps_distinctions (tests.test_all.Words.test_conservative_keeps_distinctions) ... ok
+test_all_pairs_of_two_by_two (tests.test_delegation.Delegation.test_all_pairs_of_two_by_two) ... ok
+test_bad_choices (tests.test_delegation.Delegation.test_bad_choices) ... ok
+test_bad_tables (tests.test_delegation.Delegation.test_bad_tables) ... ok
+test_every_three_by_three (tests.test_delegation.Delegation.test_every_three_by_three) ... ok
+test_rectangular_and_multiple_failures (tests.test_delegation.Delegation.test_rectangular_and_multiple_failures) ... ok
+test_unknown_letter (tests.test_delegation.Delegation.test_unknown_letter) ... ok
 test_defects (tests.test_development.DevelopmentChecks.test_defects) ... ok
 test_erosion_exhaustive (tests.test_development.DevelopmentChecks.test_erosion_exhaustive) ... ok
 test_founding (tests.test_development.DevelopmentChecks.test_founding) ... ok
@@ -31,6 +37,6 @@ test_renewal (tests.test_weekend.Weekend.test_renewal) ... ok
 test_walk (tests.test_weekend.Weekend.test_walk) ... ok
 
 ----------------------------------------------------------------------
-Ran 30 tests in 6.666s
+Ran 36 tests in 35.488s
 
 OK

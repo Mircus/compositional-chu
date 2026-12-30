@@ -18,6 +18,27 @@ Run `python examples/weekend.py` with no dependencies. It enumerates the maximal
 
 [Check the output](results/weekend.txt) · [Eleven further examples](examples/run_all.py) · [Original paper](paper/Compositional-Chu.pdf)
 
+## Check a delegation against a changed brief
+
+From the repository root run `python -m pip install .` with Python 3.10 or newer. The [delegation module](cchu/delegation.py) uses the standard library. Each key names a required context. All tables must use the same zero-based row and column choices in the same order.
+
+```python
+from cchu.delegation import maximal, survives, conflicts
+
+old = {"walk": [[1, 1], [1, 1]]}
+added = {"recognition": [[0, 1], [1, 1]]}
+grant, = maximal(old)
+assert not survives(grant, added)
+assert conflicts(grant, added) == [(0, 0, "recognition")]
+assert maximal({**old, **added}) == [((0, 1), (1,)), ((1,), (0, 1))]
+```
+
+Proposition 5.5 assumes unchanged old verdicts. For a revised old verdict, recheck against the complete revised set. A grant is a pair of nonempty sets of choices, represented by tuples. Maximal means that neither agent can gain another choice while keeping the grant safe. Several incomparable grants may exist.
+
+**Scale.** Checking one grant scans at most the permitted pairs times the supplied contexts. Enumerating all maximal grants can produce exponentially many answers. The separate `is_unified` search can require factorial work even on small tables. Use `survives` for a yes/no renewal decision.
+
+**Release history.** v1.1.1 corrects Example 7.3 in both papers and handles empty tables in `boxes`. v1.2.0 implements general two-agent delegation and adds packaging and automated tests. See [protected commitments and erosion](cchu/identity.py) for the distinct question of which earlier verdicts must survive a revision.
+
 ## When an ending changes the past
 
 ![Compositional Chu — four ways to combine two piano passages, one unreachable outcome](assets/piano.svg)
@@ -68,7 +89,7 @@ python -m unittest discover -v
 python examples/run_all.py
 ```
 
-Compare with the [test log](results/tests.txt) and [example transcript](results/examples.txt). Example 6 searches for [endings](cchu/endings.py), example 10 examines [individual works](cchu/individual.py), and example 11 solves the [loop problem](cchu/loops.py). The example transcript was recorded with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0, and the v1.1.1 test log with Python 3.13.18, NumPy 2.5.3 and SciPy 1.18.1.
+Compare with the [test log](results/tests.txt) and [example transcript](results/examples.txt). Example 6 searches for [endings](cchu/endings.py), example 10 examines [individual works](cchu/individual.py), and example 11 solves the [loop problem](cchu/loops.py). The example transcript was recorded with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0, with the same environment used for the v1.2.0 test log.
 
 To rebuild the paper with a full TeX Live distribution including TikZ, run the following twice from the paper directory.
 

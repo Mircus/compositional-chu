@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compositional-chu"
+version = "1.2.0"
+description = "Finite models of delegation, renewal and contextual meaning"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+loops = ["numpy>=1.23", "scipy>=1.9"]
+
+[tool.setuptools]
+packages = ["cchu"]

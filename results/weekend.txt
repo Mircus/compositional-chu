@@ -1,4 +1,4 @@
 0 = cut or obscured, 1 = shown or heard
 Walking past only: [((0, 1), (0, 1))]
-Both endings: [((1,), (0, 1)), ((0, 1), (1,))]
+Both endings: [((0, 1), (1,)), ((1,), (0, 1))]
 Failed renewal (editor, composer, ending): [(0, 0, 'R')]

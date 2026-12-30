@@ -1,22 +1,23 @@
-"""Figure 1 and Section 5. Run with python examples/weekend.py."""
-from itertools import product, combinations
+"""Figure 1 and Proposition 5.5. Run with python examples/weekend.py."""
+import sys
+from pathlib import Path
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from cchu import delegation
 
 OPTIONS = (0, 1)
+# Rows: gesture cut/shown. Columns: phrase obscured/heard.
+ENDINGS = {"W": [[1, 1], [1, 1]], "R": [[0, 1], [1, 1]]}
 
 
 def conflicts(editor, composer, endings):
-    """0 means gesture cut or phrase obscured. R requires at least one cue."""
-    return [(x, y, k) for x, y, k in product(editor, composer, endings)
-            if k == "R" and not (x or y)]
+    return delegation.conflicts((editor, composer), {k: ENDINGS[k] for k in endings})
 
 
 def maximal(endings):
-    grants = [a for n in (1, 2) for a in combinations(OPTIONS, n)]
-    safe = [(a, b) for a, b in product(grants, repeat=2)
-            if not conflicts(a, b, endings)]
-    return [(a, b) for a, b in safe if not any(
-        (a, b) != (c, d) and set(a) <= set(c) and set(b) <= set(d)
-        for c, d in safe)]
+    return delegation.maximal({k: ENDINGS[k] for k in endings})
 
 
 if __name__ == "__main__":

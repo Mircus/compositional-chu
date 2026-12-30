@@ -24,6 +24,8 @@ class DFA:
 
     def run(self, word, q=0):
         for a in word:
+            if a not in self.alphabet:
+                raise ValueError(f"unknown letter {a!r} for alphabet {self.alphabet!r}")
             q = self.delta[q][self.alphabet.index(a)]
         return q
 

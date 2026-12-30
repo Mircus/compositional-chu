@@ -6,3 +6,7 @@ __pycache__/
 *.log
 *.out
 *.toc
+
+build/
+dist/
+*.egg-info/

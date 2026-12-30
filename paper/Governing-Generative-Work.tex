@@ -1144,14 +1144,15 @@ additional structure beyond the sequential examples developed here.
 
 \section{Reproduction}
 The companion repository \texttt{compositional-chu}, tag
-\texttt{v1.1.1}, includes this paper, its original version, Python programs,
+\texttt{v1.2.0}, includes this paper, its original version, Python programs,
 tests and captured output. The delegation example of Section 1 is
 \texttt{examples/weekend.py}. The general statement,
-Proposition~\ref{renew}, is proved in Section 5 and is not implemented. From its root run
+Proposition~\ref{renew}, is implemented for finite Boolean tables in \texttt{cchu/delegation.py}. From its root run
 \begin{small}
 \begin{verbatim}
 python -m pip install -r requirements.txt
 python -m unittest discover -v
+python examples/weekend.py
 python examples/run_all.py
 \end{verbatim}
 \end{small}
