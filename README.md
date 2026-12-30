@@ -2,12 +2,14 @@
 
 
 
+
+**Governing Generative Work** · Mirco A. Mannucci · HoloMathics, LLC · v1.2.1
+
 <p align="center">
   <img src="assets/piano.svg"
        alt="Compositional Chu — Many AI Agents. One Coherent Work."
        width="900">
 </p>
-**Governing Generative Work** · Mirco A. Mannucci · HoloMathics, LLC · v1.2.1
 
 [Read the paper](paper/Governing-Generative-Work.pdf) · [Try the example](examples/weekend.py) · [Explore the implementation](cchu/) · [Tests](https://github.com/Mircus/compositional-chu/actions/workflows/tests.yml) · [Citation](CITATION.cff) · [License](LICENSE)
 
