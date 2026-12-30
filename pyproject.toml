@@ -1,12 +1,14 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "compositional-chu"
-version = "1.2.0"
+version = "1.2.1"
 description = "Finite models of delegation, renewal and contextual meaning"
 readme = "README.md"
+license = "LicenseRef-HoloMathics-Noncommercial-Research-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 
 [project.optional-dependencies]

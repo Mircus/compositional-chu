@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 15
     strategy:
       matrix:
-        python: ["3.11", "3.12", "3.13"]
+        python: ["3.10", "3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -16,4 +16,9 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m pip install ".[loops]"
       - run: python -m unittest discover -v
-      - run: python examples/weekend.py | diff - results/weekend.txt
+      - name: Verify both complete example transcripts
+        run: |
+          python examples/weekend.py > "$RUNNER_TEMP/weekend"
+          python examples/run_all.py > "$RUNNER_TEMP/examples"
+          echo "ade048f32d8044bc813d4d9d0374dfbdd3c6d2f252a9e93f78672fd9ad518db1  $RUNNER_TEMP/weekend" | sha256sum --check
+          echo "fe9dd25f72edd2d9a933ab2b38d8e817b7c19f26828910f0e873068ede638fef  $RUNNER_TEMP/examples" | sha256sum --check

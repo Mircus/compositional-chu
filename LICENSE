@@ -1,0 +1,38 @@
+HoloMathics Noncommercial Research License 1.0
+Compositional Chu Spaces
+
+1. Scope
+HoloMathics, LLC ("HoloMathics") grants the permissions below to the
+extent it holds or is authorized to license the relevant rights. "Software"
+means the code, tests, examples and accompanying README distributed with
+this license. Third-party dependencies retain their own licenses. The
+papers are provided for reading and citation and are outside this software
+license. Nothing here limits rights that applicable law grants independently.
+
+2. Research permission
+You may use, reproduce, run and modify the Software without charge for
+noncommercial research, including independent scientific evaluation and
+replication. You may share original or modified copies with other researchers
+for the same purpose if you include this license, preserve all attribution
+notices, identify your modifications and impose no conflicting terms.
+You may publish your research results. Please cite the project.
+
+3. Commercial use
+Commercial use requires a separate written license from HoloMathics, LLC
+before use. Commercial use includes incorporating the Software or modified
+versions into a commercial product, offering a hosted or paid service,
+using it in consulting or other paid client work, or using it for internal
+business operations or research directed toward commercial product
+development. The purpose of the use governs, regardless of the user's
+organizational status. Contact mirco@holomathics.com for commercial terms.
+
+4. Other rights and termination
+No other permissions are granted. This license grants no trademark rights
+and no express patent license. Permissions terminate if you breach these
+terms. You must then stop uses that require this license.
+
+5. Disclaimer
+The Software is supplied as is, without warranties of any kind, including
+merchantability, fitness for a particular purpose or noninfringement.
+To the extent permitted by law, the rights holders and contributors are
+not liable for damages arising from use of the Software.
