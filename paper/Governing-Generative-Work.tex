@@ -777,7 +777,7 @@ we use it only at the end.
 \begin{center}
 \begin{tabular}{@{}lcccc@{}}\toprule
 Opening & Stop & Append $p$ & Append $C$ & Append $pC$\\\midrule
-No theme &0&1&0&1\\
+No theme &0&1&0&0\\
 Once &1&1&0&1\\
 Twice or more &1&1&1&1\\\bottomrule
 \end{tabular}
@@ -1144,8 +1144,10 @@ additional structure beyond the sequential examples developed here.
 
 \section{Reproduction}
 The companion repository \texttt{compositional-chu}, tag
-\texttt{v1.0.0}, includes the original version of this paper, Python programs,
-tests and captured output. The delegation and renewal argument in this revision is proved directly above. From its root run
+\texttt{v1.1.1}, includes this paper, its original version, Python programs,
+tests and captured output. The delegation example of Section 1 is
+\texttt{examples/weekend.py}. The general statement,
+Proposition~\ref{renew}, is proved in Section 5 and is not implemented. From its root run
 \begin{small}
 \begin{verbatim}
 python -m pip install -r requirements.txt

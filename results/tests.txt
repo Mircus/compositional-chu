@@ -11,6 +11,7 @@ test_against_integer_program (tests.test_all.Loops.test_against_integer_program)
 test_small (tests.test_all.Loops.test_small) ... ok
 test_aspects (tests.test_all.Tables.test_aspects) ... ok
 test_core (tests.test_all.Tables.test_core) ... ok
+test_empty (tests.test_all.Tables.test_empty) ... ok
 test_meanings_multiply (tests.test_all.Tables.test_meanings_multiply) ... ok
 test_memory_bounds (tests.test_all.Tables.test_memory_bounds) ... ok
 test_rectangle_criterion (tests.test_all.Tables.test_rectangle_criterion) ... ok
@@ -20,6 +21,8 @@ test_defects (tests.test_development.DevelopmentChecks.test_defects) ... ok
 test_erosion_exhaustive (tests.test_development.DevelopmentChecks.test_erosion_exhaustive) ... ok
 test_founding (tests.test_development.DevelopmentChecks.test_founding) ... ok
 test_generators (tests.test_development.DevelopmentChecks.test_generators) ... ok
+test_once_and_again_table (tests.test_development.DevelopmentChecks.test_once_and_again_table)
+The table printed in Example 7.3. ... ok
 test_same_self_table (tests.test_development.DevelopmentChecks.test_same_self_table) ... ok
 test_tight (tests.test_development.DevelopmentChecks.test_tight) ... ok
 test_warrior (tests.test_development.DevelopmentChecks.test_warrior) ... ok
@@ -28,6 +31,6 @@ test_renewal (tests.test_weekend.Weekend.test_renewal) ... ok
 test_walk (tests.test_weekend.Weekend.test_walk) ... ok
 
 ----------------------------------------------------------------------
-Ran 28 tests in 11.690s
+Ran 30 tests in 6.666s
 
 OK

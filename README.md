@@ -1,6 +1,6 @@
 # Governing Generative Work
 
-**Delegation, Revision and Compositional Chu Spaces** · Mirco A. Mannucci · v1.1.0
+**Delegation, Revision and Compositional Chu Spaces** · Mirco A. Mannucci · v1.1.1
 
 [Read the paper](paper/Governing-Generative-Work.pdf) · [LaTeX](paper/Governing-Generative-Work.tex) · [Run the opening example](examples/weekend.py) · [Test results](results/tests.txt)
 
@@ -8,7 +8,7 @@ Can a director let two agents work independently and still leave both endings op
 
 The editor wants to cut the child's hands from the shot. The composer wants to obscure the piano phrase. Either change works alone. Together they remove the cue that makes the recognition scene possible.
 
-Run `python examples/weekend.py` with no dependencies. It enumerates the maximal permissions in Figure 1 and identifies the exact combination that defeats renewal.
+Run `python examples/weekend.py` with no dependencies. It enumerates the maximal permissions for the table in Figure 1 and identifies the exact combination that defeats renewal.
 
 | Promise | Editor | Composer |
 |---|---|---|
@@ -68,7 +68,7 @@ python -m unittest discover -v
 python examples/run_all.py
 ```
 
-Compare with the [test log](results/tests.txt) and [example transcript](results/examples.txt). Example 6 searches for [endings](cchu/endings.py), example 10 examines [individual works](cchu/individual.py), and example 11 solves the [loop problem](cchu/loops.py). The recorded run used Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
+Compare with the [test log](results/tests.txt) and [example transcript](results/examples.txt). Example 6 searches for [endings](cchu/endings.py), example 10 examines [individual works](cchu/individual.py), and example 11 solves the [loop problem](cchu/loops.py). The example transcript was recorded with Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0, and the v1.1.1 test log with Python 3.13.18, NumPy 2.5.3 and SciPy 1.18.1.
 
 To rebuild the paper with a full TeX Live distribution including TikZ, run the following twice from the paper directory.
 

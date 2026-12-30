@@ -16,6 +16,9 @@ def rand(rng, n, m, p=.5):
 class Tables(unittest.TestCase):
     def setUp(self): self.rng = random.Random(7)
 
+    def test_empty(self):
+        self.assertEqual((boxes([]), boolean_rank([])), ([], 0))
+
     def test_rectangle_criterion(self):
         for _ in range(500):
             M = rand(self.rng, 3, 4)

@@ -41,6 +41,8 @@ def concepts(M):
 
 def boxes(M):
     """Maximal rectangles (A, B) inside the accepted pairs."""
+    if not M:
+        return []
     out = []
     for A in concepts(M):
         B = frozenset(j for j in range(len(M[0])) if all(M[i][j] for i in A))

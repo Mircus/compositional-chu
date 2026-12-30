@@ -41,6 +41,13 @@ class DevelopmentChecks(unittest.TestCase):
     def test_defects(self):
         self.assertEqual(increase(1).defects()[("p","p")],(1,3,4,2))
 
+    def test_once_and_again_table(self):
+        """The table printed in Example 7.3."""
+        G = DFA("pxC",(0,0),lambda s,a:(min(2,s[0]+(a=="p")),int(s[1] or a=="C")),
+                lambda s:s[0]>=1+s[1])
+        rows = {w:[int(G.accepts(w+end)) for end in ("","p","C","pC")] for w in ("","p","pp")}
+        self.assertEqual(rows,{"":[0,1,0,0],"p":[1,1,0,1],"pp":[1,1,1,1]})
+
     def test_generators(self):
         for k in range(1,6):
             D = increase(k)
